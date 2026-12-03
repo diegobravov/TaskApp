@@ -28,7 +28,7 @@ Esta es una aplicación de gestión de tareas que permite a los usuarios crear, 
 ### Clonar el repositorio
 
 ```bash
-git clone https://github.com/Eghost1/TaskApp.git
+git clone https://github.com/egox12/TaskApp.git
 cd TaskApp
 ```
 
